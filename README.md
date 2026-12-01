@@ -1,5 +1,5 @@
 <!-- Profile README for pallavsur-pixel -->
-<h1 align="center">👋 Hi, I'm pallavsur-pixel</h1>
+<h1 align="center">👋 Hi, I'm Pallav Sur</h1>
 <h3 align="center">Full-Stack Developer · Java Backend Focus · AI/ML with Python</h3>
 
 <p align="center">
