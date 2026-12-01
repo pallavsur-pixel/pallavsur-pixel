@@ -37,7 +37,7 @@
 
 <p align="center">
   ☕ I build <b>full-stack applications</b>, with a strong focus on Java backend development using Spring Boot, REST APIs, and SQL.<br/>
-  🤖 I also use Python for AI/ML work, including MessageGuard’s SMS spam detection and model comparison project.
+  🤖 I also use Python to explore AI/ML and build intelligent, data-driven features.
 </p>
 
 ---
