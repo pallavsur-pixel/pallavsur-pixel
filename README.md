@@ -55,15 +55,6 @@
 
 ---
 
-## 🎓 Education
-
-| Institution | Program | Details |
-| :--- | :--- | :--- |
-| **Ramdeobaba University, Nagpur** | B.Tech, Computer Science and Engineering | 2024–2028 · Score: 9.19 |
-| **Dr. Ambedkar College, Nagpur** | Class 12 | 2024 · 80.67% |
-| **Tbrans Mundle English Medium School, Nagpur** | Class 10 | 2022 · 93.80% |
-
----
 
 ## 🧰 Tech Stack
 
