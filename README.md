@@ -22,24 +22,18 @@
   <a href="mailto:pallavsur@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Pallav" />
   </a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%7C%20Java%20Backend%20%7C%20AI%2FML-7C3AED?style=for-the-badge" alt="Full-stack development, Java backend, and AI/ML" />
+
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-<p align="center">
-  <b>🎓 B.Tech · Computer Science & Engineering · Ramdeobaba University</b><br/>
-  <sub>Nagpur, India · 2024–2028</sub>
-</p>
-
-<p align="center">
-  💻 Through hands-on academic and team projects, I’ve built and deployed full-stack web and mobile apps, including responsive interfaces, REST APIs, authentication, and database integrations.<br/>
-  ☕ I’m focused on Java backend development, using Java, Spring Boot, REST APIs, and SQL to build application logic and connect services with data.<br/>
-  🤖 I also use Python for AI/ML and data-driven features.
-</p>
+- 💻 **Java Backend & Full-Stack Developer** focused on building REST APIs and data-backed applications.
+- 🎓 **B.Tech Computer Science & Engineering** at **Ramdeobaba University, Nagpur** (2024–2028).
+- 🛠️ Hands-on project experience with **Java, Spring Boot, React, TypeScript, REST APIs, PostgreSQL, Supabase, Node.js, and Express**.
+- 🤖 **Python for AI/ML**, including text classification and model evaluation.
+- 📍 Based in **Nagpur, India**.
 
 ---
 
