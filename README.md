@@ -1,13 +1,13 @@
 <!-- Profile README for pallavsur-pixel -->
 <h1 align="center">👋 Hi, I'm pallavsur-pixel</h1>
-<h3 align="center">Computer Science & Engineering student · Full-Stack Developer · AI/ML enthusiast</h3>
+<h3 align="center">Java Backend Development · Full-Stack Builder · CSE Student</h3>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7C3AED,100:FF4ECD&height=190&section=header&text=Building%20ideas%20into%20useful%20software&fontSize=27&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Cyan, violet, and pink gradient profile banner" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=Full-Stack+Development;Applied+Machine+Learning;Building+for+real-world+problems" alt="Areas of interest" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=Java+Backend+Development;Spring+Boot+%26+REST+APIs;Building+full-stack+apps;Exploring+AI%2FML+with+Python" alt="Areas of interest" />
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
     <img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Pallav" />
   </a>
   &nbsp;
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%7C%20AI%2FML-7C3AED?style=for-the-badge" alt="Full-stack and AI/ML" />
+  <img src="https://img.shields.io/badge/Focus-Java%20Backend%20%7C%20Spring%20Boot-7C3AED?style=for-the-badge" alt="Full-stack and AI/ML" />
 </p>
 
 ---
@@ -36,8 +36,8 @@
 </p>
 
 <p align="center">
-  I build web and mobile apps, REST APIs, and data-backed features.<br/>
-  Lately, I’ve been exploring machine learning through SMS spam detection and model comparison.
+  ☕ My current focus is <b>Java backend development</b>—building REST APIs and database-backed services with Spring Boot and SQL.<br/>
+  🚀 I also build full-stack apps and have explored AI/ML with Python through MessageGuard’s SMS spam detection and model comparison project.
 </p>
 
 ---
@@ -50,7 +50,7 @@
 | **[MessageGuard](https://github.com/pallavsur-pixel/MessageGuard)** | SMS spam detection and model-comparison app. Trains and compares four classifiers, supports custom datasets and bulk CSV predictions, and reports metrics such as F1 score and ROC curves. | Python, scikit-learn, TF-IDF, Streamlit, Pandas, NumPy |
 | **[Science Resource Gap System](https://github.com/pallavsur-pixel/IdeaLab-application)** | Backend for assessing school resources, calculating gaps, prioritizing requirements, and managing role-based access and reports. | Node.js, TypeScript, Express, PostgreSQL, Redis, BullMQ |
 | **[VYOM+ Invoice Intelligence](https://github.com/pallavsur-pixel/Code4Good)** | Proposal for a GST invoice workflow that combines document extraction, validation, evidence-linked review, and structured export. | Python, FastAPI, React, PostgreSQL, OCR / document AI |
-| **[OnlineCarService](https://github.com/pallavsur-pixel/OnlineCarService)** | An online car-service project. Visit the repository for the current implementation and technology details. | See repository |
+| **[OnlineCarService](https://github.com/pallavsur-pixel/OnlineCarService)** | Java backend project for online car-service workflows. | Java, Backend |
 
 ---
 
@@ -67,9 +67,9 @@
 ## 🧰 Tech Stack
 
 <p align="center"><b>LANGUAGES</b><br/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
@@ -77,10 +77,11 @@
 </p>
 
 <p align="center"><b>WEB & BACKEND</b><br/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/REST_APIs-7C3AED?style=for-the-badge" alt="REST APIs" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/REST_APIs-7C3AED?style=for-the-badge" alt="REST APIs" />
 </p>
