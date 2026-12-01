@@ -3,7 +3,7 @@
 <h3 align="center">Full-Stack Developer · Java Backend Focus · AI/ML with Python</h3>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7C3AED,100:FF4ECD&height=190&section=header&text=Building%20ideas%20into%20useful%20software&fontSize=27&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Cyan, violet, and pink gradient profile banner" />
+  <img src="https://raw.githubusercontent.com/pallavsur-pixel/pallavsur-pixel/main/assets/profile-banner.gif" alt="Animated illustration of a developer coding at a desk in a neon-lit city" width="100%" />
 </p>
 
 <p align="center">
