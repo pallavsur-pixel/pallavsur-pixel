@@ -32,7 +32,7 @@
 - 💻 **Java Backend & Full-Stack Developer** focused on building REST APIs and data-backed applications.
 - 🎓 **B.Tech Computer Science & Engineering** at **Ramdeobaba University, Nagpur** (2024–2028).
 - 🛠️ Hands-on project experience with **Java, Spring Boot, React, TypeScript, REST APIs, PostgreSQL, Supabase, Node.js, and Express**.
-- 🤖 **Python for AI/ML**, including text classification and model evaluation.
+- 🤖 **Python for AI/ML development**, building software with machine-learning capabilities.
 - 📍 Based in **Nagpur, India**.
 
 ---
