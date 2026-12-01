@@ -15,9 +15,15 @@
     <img src="https://img.shields.io/badge/GitHub-pallavsur--pixel-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
   </a>
   &nbsp;
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%7C%20AI%2FML-7C3AED?style=for-the-badge" alt="Full-stack and AI/ML" />
+  <a href="https://www.linkedin.com/in/pallav-sur-58290037a">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
   &nbsp;
-  <img src="https://img.shields.io/badge/Location-Nagpur%2C%20India-0891B2?style=for-the-badge" alt="Nagpur, India" />
+  <a href="mailto:pallavsur@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Pallav" />
+  </a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%7C%20AI%2FML-7C3AED?style=for-the-badge" alt="Full-stack and AI/ML" />
 </p>
 
 ---
@@ -104,20 +110,6 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pallavsur-pixel&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=E6F1FF&border_radius=14" alt="Most used programming languages" />
-</p>
-
----
-
-## 📬 Connect with Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/pallav-sur-58290037a">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:pallavsur@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Pallav" />
-  </a>
 </p>
 
 ---
