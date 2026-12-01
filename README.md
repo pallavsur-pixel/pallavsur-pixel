@@ -6,9 +6,6 @@
   <img src="https://raw.githubusercontent.com/pallavsur-pixel/pallavsur-pixel/main/assets/profile-banner.gif" alt="Animated illustration of a developer coding at a desk in a neon-lit city" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=Java+Backend+Development;Spring+Boot+%26+REST+APIs;Building+full-stack+apps;Exploring+AI%2FML+with+Python" alt="Areas of interest" />
-</p>
 
 <p align="center">
   <a href="https://github.com/pallavsur-pixel">
