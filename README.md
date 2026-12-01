@@ -42,41 +42,16 @@
 
 ---
 
-## 📌 Popular Repositories
+## 🚀 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/pallavsur-pixel/MessageGuard">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=pallavsur-pixel&repo=MessageGuard&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=E6F1FF&icon_color=FF4ECD" alt="MessageGuard repository card" width="49%" />
-  </a>
-  <a href="https://github.com/pallavsur-pixel/IdeaLab-application">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=pallavsur-pixel&repo=IdeaLab-application&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=E6F1FF&icon_color=FF4ECD" alt="IdeaLab application repository card" width="49%" />
-  </a>
-  <a href="https://github.com/pallavsur-pixel/Code4Good">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=pallavsur-pixel&repo=Code4Good&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=E6F1FF&icon_color=FF4ECD" alt="Code4Good repository card" width="49%" />
-  </a>
-  <a href="https://github.com/pallavsur-pixel/OnlineCarService">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=pallavsur-pixel&repo=OnlineCarService&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=E6F1FF&icon_color=FF4ECD" alt="OnlineCarService repository card" width="49%" />
-  </a>
-</p>
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **Science on Wheels** | Cross-platform Android app for the Science on Wheels initiative, with responsive screens, REST APIs, role-based access, and AI assistance grounded in relevant database context. | React, TypeScript, Capacitor, Node.js, Express, Supabase, PostgreSQL, JWT, Gemini API |
+| **[MessageGuard](https://github.com/pallavsur-pixel/MessageGuard)** | SMS spam detection and model-comparison app. Trains and compares four classifiers, supports custom datasets and bulk CSV predictions, and reports metrics such as F1 score and ROC curves. | Python, scikit-learn, TF-IDF, Streamlit, Pandas, NumPy |
+| **[Science Resource Gap System](https://github.com/pallavsur-pixel/IdeaLab-application)** | Backend for assessing school resources, calculating gaps, prioritizing requirements, and managing role-based access and reports. | Node.js, TypeScript, Express, PostgreSQL, Redis, BullMQ |
+| **[VYOM+ Invoice Intelligence](https://github.com/pallavsur-pixel/Code4Good)** | Proposal for a GST invoice workflow that combines document extraction, validation, evidence-linked review, and structured export. | Python, FastAPI, React, PostgreSQL, OCR / document AI |
+| **[OnlineCarService](https://github.com/pallavsur-pixel/OnlineCarService)** | An online car-service project. Visit the repository for the current implementation and technology details. | See repository |
 
-<details>
-  <summary><b>✨ Project highlights</b></summary>
-
-  <br/>
-
-  **🚀 Science on Wheels** — Cross-platform Android app for the Science on Wheels initiative, with responsive screens, REST APIs, role-based access, and AI assistance grounded in relevant database context.  
-  <sub>React · TypeScript · Capacitor · Node.js · Express · Supabase · PostgreSQL · Gemini API</sub>
-
-  **🛡️ [MessageGuard](https://github.com/pallavsur-pixel/MessageGuard)** — SMS spam detection and model comparison with four classifiers, custom datasets, bulk CSV predictions, and evaluation metrics including F1 score and ROC curves.  
-  <sub>Python · scikit-learn · TF-IDF · Streamlit · Pandas · NumPy</sub>
-
-  **🏫 [Science Resource Gap System](https://github.com/pallavsur-pixel/IdeaLab-application)** — Backend for assessing school resources, calculating gaps, prioritizing requirements, and managing role-based access and reports.  
-  <sub>Node.js · TypeScript · Express · PostgreSQL · Redis · BullMQ</sub>
-
-  **🧾 [VYOM+ Invoice Intelligence](https://github.com/pallavsur-pixel/Code4Good)** — Proposal for a GST invoice workflow that combines document extraction, validation, evidence-linked review, and structured export.  
-  <sub>Python · FastAPI · React · PostgreSQL · OCR / document AI</sub>
-
-</details>
 ---
 
 ## 🎓 Education
@@ -122,7 +97,7 @@
 
 ---
 
-## 🌱 Contributions & GitHub Activity
+## ⚡ GitHub Activity
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=pallavsur-pixel&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=E6F1FF&icon_color=FF4ECD&ring_color=7C3AED&border_radius=14" alt="GitHub stats" width="49%" />
