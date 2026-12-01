@@ -1,115 +1,79 @@
-# <p align="center">👋 Hi, I'm pallavsur-pixel</p>
+<!-- Profile README for pallavsur-pixel -->
+<h1 align="center">👋 Hi, I'm pallavsur-pixel</h1>
+<h3 align="center">Computer Science & Engineering student · Full-Stack Developer · AI/ML enthusiast</h3>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Data%20Scientist&fontSize=40&fontAlignY=35&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Building%20ideas%20into%20useful%20software&fontSize=27&fontAlignY=38&animation=fadeIn" alt="Colorful profile banner" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Hi!+I'm+pallavsur-pixel+%F0%9F%91%8B&center=true&width=500&height=45">
+  <a href="https://github.com/pallavsur-pixel">
+    <img src="https://img.shields.io/badge/GitHub-pallavsur--pixel-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+  </a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%7C%20AI%2FML-5B6EE1?style=for-the-badge" alt="Full-stack and AI/ML" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Location-Nagpur%2C%20India-2E8B57?style=for-the-badge" alt="Nagpur, India" />
 </p>
 
 ---
 
-# 🎓 About Me
+## 👨‍💻 About Me
 
-🎓 <em>✏️ A sentence about you and what you do.</em>
-🔐 <em>✏️ A sentence about you and what you do.</em>
-💡 <em>✏️ A sentence about you and what you do.</em>
-
----
-
-# 🚀 Projects
-
-* 🤖 **Jarvis AI Assistant**
-* 💻 <em>✏️ What you built and why it matters.</em>
-* 👁️ <em>✏️ What you built and why it matters.</em>
-* 🎬 **Movie Analysis Project**
+- 🎓 B.Tech student in **Computer Science and Engineering** at **Ramdeobaba University, Nagpur** (2024–2028).
+- 💻 I enjoy building practical web and mobile applications, from responsive interfaces to REST APIs and data-backed features.
+- 🤖 I’m exploring machine learning through projects such as SMS spam detection and model comparison.
+- 🌱 Currently growing my skills across full-stack development, databases, and applied AI.
 
 ---
 
-# 🏆 Achievements
+## 🚀 Featured Projects
 
-* 🥈 <em>✏️ Say this in your own words.</em>
-* 🥈 <em>✏️ Say this in your own words.</em>
-* 🏅 <em>✏️ Say this in your own words.</em>
-* 🌍 <em>✏️ Say this in your own words.</em>
-* 🚀 Saarthi National Hackathon
-
----
-
-# 🌱 Open Source
-
-* 💖 GSSoC Contributor
-* 🎯 Hacktoberfest Contributor
-* 🔗 Open Source Connect
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **[Science on Wheels](https://github.com/pallavsur-pixel)** | Cross-platform Android app for the Science on Wheels initiative, with responsive screens, REST APIs, role-based access, and AI assistance grounded in relevant database context. | React, TypeScript, Capacitor, Node.js, Express, Supabase, PostgreSQL, JWT, Gemini API |
+| **[MessageGuard](https://github.com/pallavsur-pixel/MessageGuard)** | SMS spam detection and model-comparison app. Trains and compares four classifiers, supports custom datasets and bulk CSV predictions, and reports metrics such as F1 score and ROC curves. | Python, scikit-learn, TF-IDF, Streamlit, Pandas, NumPy |
+| **[Science Resource Gap System](https://github.com/pallavsur-pixel/IdeaLab-application)** | Backend for assessing school resources, calculating gaps, prioritizing requirements, and managing role-based access and reports. | Node.js, TypeScript, Express, PostgreSQL, Redis, BullMQ |
+| **[VYOM+ Invoice Intelligence](https://github.com/pallavsur-pixel/Code4Good)** | Proposal for a GST invoice workflow that combines document extraction, validation, evidence-linked review, and structured export. | Python, FastAPI, React, PostgreSQL, OCR / document AI |
+| **[OnlineCarService](https://github.com/pallavsur-pixel/OnlineCarService)** | An online car-service project. Visit the repository for the current implementation and technology details. | See repository |
 
 ---
 
-# 👩‍💻 IEEE
+## 🎓 Education
 
-* 🌸 IEEE WIE Member
-* 🎤 Tech Event Organizer
-
----
-
-# 🧠 Skills
-
-* Python, C++, Java
-* <em>✏️ The tools you reach for, in a sentence.</em>
-* <em>✏️ The tools you reach for, in a sentence.</em>
-* HTML, CSS, JavaScript
-* Git, GitHub, Canva
+| Institution | Program | Details |
+| :--- | :--- | :--- |
+| **Ramdeobaba University, Nagpur** | B.Tech, Computer Science and Engineering | 2024–2028 · Score: 9.19 |
+| **Dr. Ambedkar College, Nagpur** | Class 12 | 2024 · 80.67% |
+| **Tbrans Mundle English Medium School, Nagpur** | Class 10 | 2022 · 93.80% |
 
 ---
 
-# 🔥 Badges
+## 🛠️ Skills
 
-![GSSoC](https://img.shields.io/badge/GSSoC-Contributor-ff69b4?style=for-the-badge)
-![Hacktoberfest](https://img.shields.io/badge/Hacktoberfest-Contributor-orange?style=for-the-badge)
-![AI](https://img.shields.io/badge/AI-Enthusiast-purple?style=for-the-badge)
-
----
-
-# 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/your-handle)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge\&logo=google-chrome)](https://github.com/pallavsur-pixel)
+**Programming:** C, C++, Java, Python, SQL, PL/SQL, TypeScript, JavaScript  
+**Frontend:** React, React Router, HTML, CSS, Tailwind CSS, Vite  
+**Backend:** Node.js, Express.js, Spring Boot, REST APIs  
+**Data & Machine Learning:** PostgreSQL, Supabase, Redis, scikit-learn, TF-IDF, Pandas, NumPy, Matplotlib, Seaborn  
+**Tools & Platforms:** Git, GitHub, Postman, Capacitor, Android SDK, Gradle, Render  
+**Languages:** English, Hindi
 
 ---
 
-# 🎨 Fun Fact
+## 📊 GitHub Activity
 
-* 🎨 Painting & Sketching
-* 🏀 <em>✏️ Say this in your own words.</em>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=pallavsur-pixel&show_icons=true&theme=shadow_blue&hide_border=true" alt="GitHub stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=pallavsur-pixel&theme=shadow_blue&hide_border=true" alt="GitHub contribution streak" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pallavsur-pixel&layout=compact&theme=shadow_blue&hide_border=true" alt="Most used programming languages" />
+</p>
 
 ---
 
-✨ <em>✏️ Say this in your own words.</em>
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/your-handle?) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:you@example.com) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/satnova_2017) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/AasthaY48535740) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=pallavsur-pixel&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=pallavsur-pixel&theme=shadow_blue&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=pallavsur-pixel&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy-chi-ten.vercel.app/?username=pallavsur-pixel&theme=darkhub&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 📈 Contribution Activity
-
-![Aastha's Contribution Activity](https://www.gitskins.com/api/section/heatmap?username=pallavsur-pixel&theme=github-dark&mode=dark)
----
-[![](https://visitcount.itsvg.in/api?id=pallavsur-pixel&icon=0&color=0)](https://visitcount.itsvg.in)
-
-![LeetCode Stats](https://leetcard.jacoblin.cool/Ta8jAiAJmV)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Visit%20Profile-orange)](https://leetcode.com/Ta8jAiAJmV/)
-
-<p align="center"><sub>pallavsur-pixel · <a href="https://www.gitskins.com/readme-generator?template=community-light-one-vkwm">Light one</a> template by <a href="https://www.gitskins.com/creators/aastha-yadav2">@aastha-yadav2</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=pallavsur-pixel">GitSkins</a></sub></p>
+<p align="center">
+  <a href="https://github.com/pallavsur-pixel">Explore my repositories</a>
+  &nbsp;·&nbsp; Built with curiosity in Nagpur, India
+</p>
