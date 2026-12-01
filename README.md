@@ -22,6 +22,10 @@
   <a href="mailto:pallavsur@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Pallav" />
   </a>
+  &nbsp;
+  <a href="https://leetcode.com/u/PallavSur05/">
+    <img src="https://img.shields.io/badge/LeetCode-PallavSur05-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile: PallavSur05" />
+  </a>
 
 </p>
 
@@ -34,6 +38,7 @@
 - 🛠️ Hands-on project experience with **Java, Spring Boot, React, TypeScript, REST APIs, PostgreSQL, Supabase, Node.js, and Express**.
 - 🤖 **Python for AI/ML development**, building software with machine-learning capabilities.
 - 📍 Based in **Nagpur, India**.
+- 🧩 **LeetCode:** [PallavSur05](https://leetcode.com/u/PallavSur05/).
 
 ---
 
@@ -83,11 +88,17 @@
 
 ---
 
-## ⚡ GitHub Activity
+## ⚡ GitHub & LeetCode Activity
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=pallavsur-pixel&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=E6F1FF&icon_color=FF4ECD&ring_color=7C3AED&border_radius=14" alt="GitHub stats" width="49%" />
   <img src="https://streak-stats.demolab.com/?user=pallavsur-pixel&hide_border=true&background=0D1117&ring=00E5FF&fire=FF4ECD&currStreakLabel=00E5FF&sideLabels=C4B5FD&currStreakNum=FFFFFF&sideNums=FF4ECD&dates=94A3B8&stroke=7C3AED&border=7C3AED" alt="GitHub contribution streak" width="49%" />
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/PallavSur05/">
+    <img src="https://leetcard.jacoblin.cool/PallavSur05?theme=dark&font=Fira%20Code" alt="LeetCode stats for PallavSur05" width="60%" />
+  </a>
 </p>
 
 <p align="center">
