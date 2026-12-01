@@ -38,7 +38,7 @@
 - 🛠️ Hands-on project experience with **Java, Spring Boot, React, TypeScript, REST APIs, PostgreSQL, Supabase, Node.js, and Express**.
 - 🤖 **Python for AI/ML development**, building software with machine-learning capabilities.
 - 📍 Based in **Nagpur, India**.
-- 🧩 **LeetCode:** [PallavSur05](https://leetcode.com/u/PallavSur05/).
+- 🧩 **Problem solving:** Practicing data structures & algorithms and SQL challenges on [LeetCode](https://leetcode.com/u/PallavSur05/).
 
 ---
 
