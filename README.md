@@ -1,6 +1,6 @@
 <!-- Profile README for pallavsur-pixel -->
 <h1 align="center">👋 Hi, I'm pallavsur-pixel</h1>
-<h3 align="center">Java Backend Development · Full-Stack Builder · CSE Student</h3>
+<h3 align="center">Full-Stack Developer · Java Backend Focus · AI/ML with Python</h3>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7C3AED,100:FF4ECD&height=190&section=header&text=Building%20ideas%20into%20useful%20software&fontSize=27&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Cyan, violet, and pink gradient profile banner" />
@@ -23,7 +23,7 @@
     <img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Pallav" />
   </a>
   &nbsp;
-  <img src="https://img.shields.io/badge/Focus-Java%20Backend%20%7C%20Spring%20Boot-7C3AED?style=for-the-badge" alt="Full-stack and AI/ML" />
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%7C%20Java%20Backend%20%7C%20AI%2FML-7C3AED?style=for-the-badge" alt="Full-stack development, Java backend, and AI/ML" />
 </p>
 
 ---
@@ -36,8 +36,8 @@
 </p>
 
 <p align="center">
-  ☕ My current focus is <b>Java backend development</b>—building REST APIs and database-backed services with Spring Boot and SQL.<br/>
-  🚀 I also build full-stack apps and have explored AI/ML with Python through MessageGuard’s SMS spam detection and model comparison project.
+  ☕ I build <b>full-stack applications</b>, with a strong focus on Java backend development using Spring Boot, REST APIs, and SQL.<br/>
+  🤖 I also use Python for AI/ML work, including MessageGuard’s SMS spam detection and model comparison project.
 </p>
 
 ---
@@ -83,7 +83,6 @@
   <img src="https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/REST_APIs-7C3AED?style=for-the-badge" alt="REST APIs" />
 </p>
 
 <p align="center"><b>DATA, ML & TOOLS</b><br/>
