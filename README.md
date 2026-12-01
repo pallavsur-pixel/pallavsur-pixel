@@ -102,5 +102,5 @@
 
 <p align="center">
   <a href="https://github.com/pallavsur-pixel">🐙 Explore my repositories</a>
-  &nbsp;·&nbsp; Built with curiosity in Nagpur, India
+  &nbsp;·&nbsp; Thanks for stopping by
 </p>
