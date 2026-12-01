@@ -100,16 +100,16 @@
 ## ⚡ GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pallavsur-pixel&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=E6F1FF&icon_color=FF4ECD&ring_color=7C3AED&border_radius=14" alt="GitHub stats" width="49%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=pallavsur-pixel&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=E6F1FF&icon_color=FF4ECD&ring_color=7C3AED&border_radius=14" alt="GitHub stats" width="49%" />
   <img src="https://streak-stats.demolab.com/?user=pallavsur-pixel&hide_border=true&background=0D1117&ring=00E5FF&fire=FF4ECD&currStreakLabel=00E5FF&sideLabels=C4B5FD&currStreakNum=FFFFFF&sideNums=FF4ECD&dates=94A3B8&stroke=7C3AED&border=7C3AED" alt="GitHub contribution streak" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pallavsur-pixel&bg_color=0D1117&color=E6F1FF&line=00E5FF&point=FF4ECD&area=true&hide_border=true&custom_title=Contribution%20Activity&radius=12" alt="Contribution graph with cyan and magenta highlights" width="98%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=pallavsur-pixel&bg_color=0D1117&color=E6F1FF&line=00E5FF&point=FF4ECD&area=true&hide_border=true&custom_title=Contribution%20Activity&radius=12" alt="Contribution graph with cyan and magenta highlights" width="98%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pallavsur-pixel&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=E6F1FF&border_radius=14" alt="Most used programming languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=pallavsur-pixel&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=E6F1FF&border_radius=14" alt="Most used programming languages" />
 </p>
 
 ---
