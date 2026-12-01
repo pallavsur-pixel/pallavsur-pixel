@@ -36,8 +36,9 @@
 </p>
 
 <p align="center">
-  ☕ I build <b>full-stack applications</b>, with a strong focus on Java backend development using Spring Boot, REST APIs, and SQL.<br/>
-  🤖 I also use Python to explore AI/ML and build intelligent, data-driven features.
+  💻 Through hands-on academic and team projects, I’ve built and deployed full-stack web and mobile apps, including responsive interfaces, REST APIs, authentication, and database integrations.<br/>
+  ☕ I’m focused on Java backend development, using Java, Spring Boot, REST APIs, and SQL to build application logic and connect services with data.<br/>
+  🤖 I also use Python for AI/ML and data-driven features.
 </p>
 
 ---
