@@ -44,12 +44,12 @@
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Built with |
+| Project | What it does | Technology / status |
 | :--- | :--- | :--- |
 | **[MessageGuard](https://github.com/pallavsur-pixel/MessageGuard)** | SMS spam detection and model-comparison app. Trains and compares four classifiers, supports custom datasets and bulk CSV predictions, and reports metrics such as F1 score and ROC curves. | Python, scikit-learn, TF-IDF, Streamlit, Pandas, NumPy |
-| **[Science Resource Gap System](https://github.com/pallavsur-pixel/IdeaLab-application)** | Backend for assessing school resources, calculating gaps, prioritizing requirements, and managing role-based access and reports. | Node.js, TypeScript, Express, PostgreSQL, Redis, BullMQ |
-| **[VYOM+ Invoice Intelligence](https://github.com/pallavsur-pixel/Code4Good)** | Proposal for a GST invoice workflow that combines document extraction, validation, evidence-linked review, and structured export. | Python, FastAPI, React, PostgreSQL, OCR / document AI |
-| **[OnlineCarService](https://github.com/pallavsur-pixel/OnlineCarService)** | Java backend project for online car-service workflows. | Java, Backend |
+| **[Science on Wheels — School Resource Gap System](https://github.com/pallavsur-pixel/IdeaLab-application)** | Cross-platform app for assessing school resources and identifying and prioritizing gaps by availability, student count, and condition. Includes role-based access, authenticated REST APIs, reports, and AI assistance grounded in database context. | React, TypeScript, Capacitor, Node.js, Express, PostgreSQL / Supabase, Redis / BullMQ, JWT, Gemini API |
+| **[VYOM+ Invoice Intelligence](https://github.com/pallavsur-pixel/Code4Good)** | README-only proposal for a GST invoice workflow combining document extraction, validation, evidence-linked human review, and structured export. | Proposed: Python, FastAPI, React, PostgreSQL, OCR / document AI |
+| **[OnlineCarService](https://github.com/pallavsur-pixel/OnlineCarService)** | Full-stack car service and maintenance system for vehicle management, service bookings, advisor approvals, payments, and role-based admin tools, with JWT authentication and seven GoF design patterns. | Java 17, Spring Boot, MySQL, Spring Data JPA, Spring Security, JWT, HTML, CSS, JavaScript |
 
 ---
 
