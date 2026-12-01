@@ -108,6 +108,20 @@
 
 ---
 
+## 📬 Connect with Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/pallav-sur-58290037a">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:pallavsur@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Pallav" />
+  </a>
+</p>
+
+---
+
 <p align="center">
   <a href="https://github.com/pallavsur-pixel">🐙 Explore my repositories</a>
   &nbsp;·&nbsp; Built with curiosity in Nagpur, India
